@@ -7,10 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A54F2E162FF6BAE80016A0E5 /* AppTheming in Frameworks */ = {isa = PBXBuildFile; productRef = A54F2E152FF6BAE80016A0E5 /* AppTheming */; };
+		A502B7582FFD77A70068180E /* AppTheming in Frameworks */ = {isa = PBXBuildFile; productRef = A54F2E152FF6BAE80016A0E5 /* AppTheming */; };
+		A502B7592FFD77A70068180E /* AppNavigation in Frameworks */ = {isa = PBXBuildFile; productRef = A502B74D2FFD75540068180E /* AppNavigation */; };
+		A530924B30013AF9009A2DF6 /* Logger in Frameworks */ = {isa = PBXBuildFile; productRef = A530924A30013AF9009A2DF6 /* Logger */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		A502B74C2FFD75220068180E /* AppNavigation */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = AppNavigation; sourceTree = "<group>"; };
+		A530924930013AE3009A2DF6 /* Logger */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Logger; sourceTree = "<group>"; };
 		A54F27632FF642460016A0E5 /* MadMachine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MadMachine.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A54F2E122FF6B9310016A0E5 /* AppTheming */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = AppTheming; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -26,11 +30,6 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A54F279B2FF65B520016A0E5 /* CustomModiers */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CustomModiers;
-			sourceTree = "<group>";
-		};
 		A54F27BA2FF65B630016A0E5 /* MadMachine */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -46,7 +45,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A54F2E162FF6BAE80016A0E5 /* AppTheming in Frameworks */,
+				A530924B30013AF9009A2DF6 /* Logger in Frameworks */,
+				A502B7592FFD77A70068180E /* AppNavigation in Frameworks */,
+				A502B7582FFD77A70068180E /* AppTheming in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -58,7 +59,6 @@
 			children = (
 				A54F2E132FF6B93E0016A0E5 /* Packages */,
 				A54F27BA2FF65B630016A0E5 /* MadMachine */,
-				A54F279B2FF65B520016A0E5 /* CustomModiers */,
 				A54F2E142FF6BAE80016A0E5 /* Frameworks */,
 				A54F27642FF642460016A0E5 /* Products */,
 			);
@@ -75,6 +75,8 @@
 		A54F2E132FF6B93E0016A0E5 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
+				A530924930013AE3009A2DF6 /* Logger */,
+				A502B74C2FFD75220068180E /* AppNavigation */,
 				A54F2E122FF6B9310016A0E5 /* AppTheming */,
 			);
 			path = Packages;
@@ -103,12 +105,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A54F279B2FF65B520016A0E5 /* CustomModiers */,
 				A54F27BA2FF65B630016A0E5 /* MadMachine */,
 			);
 			name = MadMachine;
 			packageProductDependencies = (
 				A54F2E152FF6BAE80016A0E5 /* AppTheming */,
+				A502B74D2FFD75540068180E /* AppNavigation */,
+				A530924A30013AF9009A2DF6 /* Logger */,
 			);
 			productName = MadMachine;
 			productReference = A54F27632FF642460016A0E5 /* MadMachine.app */;
@@ -295,14 +298,17 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HL94S2A6W3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MadMachine/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MadMachine;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -327,14 +333,17 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HL94S2A6W3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MadMachine/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MadMachine;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -376,6 +385,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		A502B74D2FFD75540068180E /* AppNavigation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AppNavigation;
+		};
+		A530924A30013AF9009A2DF6 /* Logger */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Logger;
+		};
 		A54F2E152FF6BAE80016A0E5 /* AppTheming */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = AppTheming;

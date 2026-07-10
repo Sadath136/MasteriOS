@@ -7,6 +7,7 @@
 
 import SwiftUI
 import AppTheming
+import Logger
 
 struct ContentView: View {
     
@@ -23,6 +24,12 @@ struct ContentView: View {
                     .background(
                         Color(themeingObject.currentAppColors.primaryColor)
                     )
+                    .onTapGesture {
+                        Task {
+                           await LoggerManager.shared.logError(AppLogger(), errorDetails: LoggerModel(fileName: #file, functionName: #function, lineNumber: #line, timestamp: "123", message: "Checker"))
+                        }
+                        
+                    }
                 NavigationLink("Go to Secound screen") {
                     SecoundView()
                 }
